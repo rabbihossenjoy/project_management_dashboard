@@ -1,0 +1,59 @@
+name: project_management_dashboard
+description: Google Sheets Based Project Management Dashboard
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Google Sheets Integration
+  googleapis: ^15.0.0
+  googleapis_auth: ^2.0.0
+  http: ^1.6.0
+  
+  # UI & Helpers
+  provider: ^6.1.5
+  shared_preferences: ^2.5.4
+  intl: ^0.20.2
+  uuid: ^4.5.2
+  url_launcher: ^6.2.1
+  flutter_dotenv: ^6.0.0
+  table_calendar: ^3.2.0
+  syncfusion_flutter_charts: ^32.1.20
+  pie_chart: ^5.4.0
+  
+  # Form & Input
+  flutter_form_builder: ^10.2.0
+  dropdown_button2: ^2.3.9
+  
+  # Icons
+  font_awesome_flutter: ^10.12.0
+  cupertino_icons: ^1.0.8
+  syncfusion_flutter_gauges: ^32.1.20
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/credentials.json
+    - .env
+  
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter-Regular.ttf
+        - asset: assets/fonts/Inter-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Inter-Bold.ttf
+          weight: 700
